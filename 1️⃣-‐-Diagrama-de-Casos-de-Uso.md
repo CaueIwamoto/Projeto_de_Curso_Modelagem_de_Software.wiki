@@ -6,4 +6,36 @@
 
 <img width="1019" height="688" alt="Diagrama_CasoUso-Proj2-Page-1 drawio" src="https://github.com/user-attachments/assets/a1cb7297-e0a6-4750-9dbf-f1d107ff7e61" />
 
-# Descrição dos Casos de Uso
+## Descrição dos Casos de Uso
+
+**📌 UC_01 – Realizar Cadastro**
+
+- **Atores:** Usuário, Administrador
+
+- **Descrição:** Permitir que usuários e administradores realizem cadastro no sistema.
+
+**Fluxo Principal**
+
+      1 - O ator acessa a tela de cadastro;
+
+      2 - O sistema solicita os dados necessários para cadastro;
+
+      3 - O ator informa os dados;
+
+      4 - O sistema valida as informações;
+
+      5 - O sistema registra o cadastro;
+
+      6 - O sistema confirma o cadastro realizado.
+
+**Fluxo Secundário**
+
+- <ins>FS1 - Dados Inválidos ou Incompletos</ins>
+
+      4.1 - O sistema informa o erro;
+
+      4.2 - O ator corrige os dados.
+
+**📌 UC_02 – Consultar Veículos Disponíveis**
+
+- **Atores:** Usuário
