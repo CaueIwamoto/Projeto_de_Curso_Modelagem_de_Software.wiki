@@ -39,3 +39,107 @@
 **📌 UC_02 – Consultar Veículos Disponíveis**
 
 - **Atores:** Usuário
+
+- **Descrição:** Permitir que o usuário visualize veículos disponíveis próximos à sua localização.
+
+**Fluxo Principal**
+
+      1 - O usuário acessa o mapa;
+
+      2 - O sistema exibe os veículos disponíveis.
+
+      3 - O sistema apresenta a localização e a porcentagem da bateria dos veículos.
+
+**Fluxo Secundário**
+
+- <ins>FS1 - Não há Veículos Disponíveis</ins>
+
+       2.1 - O sistema informa indisponibilidade.
+
+**📌 UC_03 - Utilizar Transporte**
+
+- **Atores:** Usuário
+
+- **Descrição:** Permitir que o usuário utilize bicicleta ou patinete.
+
+**Fluxo Principal**
+
+      1 - O usuário seleciona um veículo;
+
+      2 - O sistema realiza o desbloqueio;
+
+      3 - O usuário inicia a viagem;
+
+      4 - O sistema monitora o trajeto;
+
+      5 - O usuário encerra a viagem;
+
+      6 - O sistema valida a área de estacionamento;
+
+      7 - O sistema finaliza a utilização do veículo.
+
+**Fluxo Secundário**
+
+- <ins>Área Inválida de Estacionamento</ins>
+
+      6.1 - O sistema impede o encerramento da viagem.
+
+**📌 UC_04 - Realizar Paagmento**
+
+- **Atores:** Usuário
+
+- **Descrição:** Permitir que o usuário realize o pagamento após a utilização do veículo.
+
+**Fluxo Principal**
+
+      1 - O sistema calcula o valor da corrida;
+
+      2 - O sistema aplica descontos e créditos;
+
+      3 - O sistema apresenta o valor final ao usuário;
+
+      4 - O usuário seleciona a forma de pagamento;
+
+      5 - O sistema processa o pagamento;
+
+      6 - O sistema confirma a transação.
+
+**Fluxo Secundário**
+
+- <ins>Pagamento não Autorizado</ins>
+
+      5.1 - O sistema informa falha no pagamento;
+
+      5.2 - O usuário realiza o pagamento novamente.
+
+**📌 UC_05 - Cadastrar Veículos**
+
+- **Atores:** Administrador
+
+- **Descrição:** Permitir que o administrador cadastre novos veículos, com seus respectivos modelos, na plataforma.
+
+**Fluxo Principal**
+
+      1 - O administrador acessa o módulo de veículos;
+
+      2 - O administrador informa os dados do veículo;
+
+      3 - O sistema valida as informações;
+
+      4 - O sistema registra o veículo na plataforma.
+
+**Fluxo Secundário**
+
+- <ins>Dados Inválidos do Veículo</ins>
+
+      3.1 - O sistema solicita correção.
+
+**📌 UC_06 - Gerenciar Frota**
+
+- **Atores:** Administrador
+
+- **Descrição:** Permite que o administrador monitore a frota em tempo real, identifique veículos com baixa carga de bateria ou necessidade de manutenção, zonas de estacionamento e acompanhe o histórico de viagens.
+
+** Fluxo Principal**
+
+       1 - O administrador acessa a 
