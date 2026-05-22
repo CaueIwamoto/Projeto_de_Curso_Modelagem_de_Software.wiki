@@ -108,7 +108,7 @@
 
 - <ins>FS4 - Área de estação de alta demanda</ins>
 
-      6.2 - O usuário devolve veículo na estação de alta demanda.
+      6.2 - O usuário devolve veículo na estação de alta demanda;
 
       6.3 - O sistema fornece crédito para próxima viagem.
 
@@ -120,9 +120,9 @@
 
 **Fluxo Principal**
 
-      1 - O sistema valida pacote assinado;
+      1 - O sistema verifica pacote assinado;
 
-      2 - O sistema valida tipo do veículo;
+      2 - O sistema verifica tipo do veículo;
 
       3 - O sistema calcula o valor da corrida;  
 
@@ -132,9 +132,7 @@
 
       6 - O cliente realiza o pagamento;
 
-      7 - O sistema processa o pagamento;
-
-      8 - O sistema confirma a transação.
+      7 - O sistema confirma a transação.
 
 **Fluxo Secundário**
 
@@ -172,7 +170,7 @@
 
 - **Atores:** Administrador
 
-- **Descrição:** Permite que o administrador monitore a frota em tempo real, identifique veículos com baixa carga de bateria ou necessidade de manutenção, zonas de estacionamento e acompanhe o histórico de viagens.
+- **Descrição:** Permite que o administrador monitore a frota em tempo real, identifique veículos com baixa carga de bateria ou necessidade de manutenção, zonas de estacionamento e acompanha o histórico de viagens.
 
 ** Fluxo Principal**
 
@@ -198,7 +196,7 @@
 
 - **Atores:** Administrador
 
-- **Descrição:** Permitir a geração e envio de relatórios, feitas pelo adminitrador.
+- **Descrição:** Permitir a geração de relatórios, feitas pelo adminitrador.
 
 **Fluxo Principal**
 
