@@ -1,26 +1,32 @@
 # Diagrama de Casos de Uso
 
-[Link para acessar o Diagrama de Casos de Uso pelo draw.io](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&dark=auto#R%3Cmxfile%20pages%3D%223%22%3E%3Cdiagram%20name%3D%22Page-1%22%20id%3D%22RTwpeuBTbLOvII1Ba7TI%22%3E7VrbcpswEP0aHtsBJGHn0Zck7SSdycS9JE8dFVSjFhAVIrbz9RVGGBCuYxOg45k8mV1dEEfnaHfBBpiF62uOY%2F8T80hg2Ka3NsDcsG0bjSz5k3k2uceCFsg9S0495SsdC%2FpMlNNU3pR6JKl1FIwFgsZ1p8uiiLii5sOcs1W9208W1O8a4yVpOBYuDpreb9QTfu4dI7P0fyB06Rd3tkzVEuKis3IkPvbYquIClwaYccZEfhWuZyTI0Ctwycdd%2FaN1tzBOInHMgMvb7zefU2tyj73I%2B%2B1v4AcRv9szi3IlYlNgIFceZ5dpGExcwbgBpk%2BECypRusU%2FSHDHEiooi2SXH0wIFlY6TAK6zBoEi6XXF2EgDUte5nd5wkGq7vIlSY0ZMCYWp0w1yjnIurIq9WDXhIVE8I3s4lewdxTQq3KfgHKpSSBUtmIjdJBiimLJcjdzCaS8UFiegis4Blg5keSxNKYrnwqyiLGbtaykll4Aa8aiJA0E5tL9lWxxm7tpwBJpz2kSy83Y%2Bp4ITVqBOWqCacE6muiijiYo7O7RhPnExGuItQkvS7lLXqZ8dRvktAtlMi58tmQRDi5L75SzNPJItkRTWmWfW5bRertFv4gQG3V%2B4VSw%2BgbKVfLNgxq%2FNR4z4z0qzPm62jjfFNaaioeyp7Qea1Y5LDOqo%2B4IpxJ9wpVPnZ2YL4k4grgVru0nCycBFvSpvh%2F7dl4NvWNU7lRJHqBJEWnkyfdRjaoea9pEDkS1iZCpaTp%2F5MZEWyLunucV3HTOnpudcawty5vc%2FPjIxfXUvXr%2B89OerX7Dmxt7UaAzNDUd2JKa%2BgE5Hg1LTfuoIDRMdJ94IY1oIrhMgnhP4d3aRa3e47vt9Bvfr4mc16Xb%2BH7FmcB9BfGLcR0yBPuCDMDeIdvCdZ%2BpP8t%2BpqBtJtkCt5HVQfJz6NTrC7Z7ggP6vEXuDi9xKG%2FSG2j6gdgfaD2n318ELUD7zHEk820J1VCoIT1V6gw11C9qM%2BzhLALsKVqGEWknFcp%2BkQ6nUoVibyIdaXTbRdnuQbONt9R5mNR5qKoOaQmYLrijq7pxvaob6Tl4d6nzfmqCN2oOVdX1U9ZNOMebSoc4o0pygLr6C4kLdJChen%2FbQRoR8xXsHw01oQCzpVCQJpRGctC3UEYdCqUoWM9eKdZrlXKw6PzPSrFs8zSpNAagsWkcrxULaq%2F4nLbvCsuvM8VMem7Ts1qKb0FvaulULYeKmbMXC7RPCSwWQHWxQKe1WPS6U3811LdYrPMXS0uKD%2F7Zp3g5d%2FZqGcGT1GJreRhqrxa0fyGDqaXLb6RvoeUcSpbXq%2BW0osWyL1741nq8WvRqC3SlFmmW%2F6nJu5d%2FTQKXfwE%3D%3C%2Fdiagram%3E%3Cdiagram%20id%3D%22sh2_GRfaWBjEPQY1IS1r%22%20name%3D%22P%C3%A1gina-2%22%3EndLPD4IgFAfwv4a7guvHNbO6dPLQmclL2dDnkKb11ycJGevgamNj%2B%2BzL4z0GYWk9HDVvqzMKUIRGYiBsTyiNkzgZNyv3STZ0O0GppZgomiGXD3Anvd6kgM7ZRAZRGdmGWGDTQGEC41pjH8auqEQALS8haMNCXnAFX7GLFKbyU6xnP4EsK39zvHLz1dyHXeGu4gL7D2IZoStC2cAJ2xFr4WKpRjSLMR%2BuhxSUffzwXQ%2F%2FF3jPrqExv9Vk6ZhaaP%2BVCT4Oy54%3D%3C%2Fdiagram%3E%3Cdiagram%20id%3D%22z7aBts8lLuXbh063i8zu%22%20name%3D%22P%C3%A1gina-3%22%3EndLPD4IgFAfwv4a7guvHNbO6dPLQmclL2dDnkKb11ycJGevgamNj%2B%2BzL4z0GYWk9HDVvqzMKUIRGYiBsTyiNkzgZNyv3STZ0O0GppZgomiGXD3Anvd6kgM7ZRAZRGdmGWGDTQGEC41pjH8auqEQALS8haMNCXnAFX7GLFKbyU6xnP4EsK39zvHLz1dyHXeGu4gL7D2IZoStC2cAJ2xFr4WKpRjSLMR%2BuhxSUffzwXQ%2F%2FF3jPrqExv9Vk6ZhaaP%2BVCT4Oy54%3D%3C%2Fdiagram%3E%3C%2Fmxfile%3E)
+[Link para acessar o Diagrama de Casos de Uso pelo draw.io](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=aaaaaaa1.drawio&dark=auto#R%3Cmxfile%20pages%3D%223%22%3E%3Cdiagram%20name%3D%22Page-1%22%20id%3D%22RTwpeuBTbLOvII1Ba7TI%22%3E7Vpdb5swFP01PG4CjEnymK%2B2UzupavbRPk0uuMErYGZMk%2FTXzwQTwGRpQoEpUqU8cC%2FXxhyfw70XooFpsL5kKPK%2BUhf7mqm7aw3MNNM0oGlq6U93N5lnBIaZY8mIK4MKx4K8YunUpTchLo4rgZxSn5Oo6nRoGGKHV3yIMbqqhj1Rv3rVCC1xzbFwkF%2F3%2FiQu9zLvEOqF%2FwqTpZdf2dDlmQDlwdIRe8ilq5ILzDUwZZTy7ChYT7Gfgpfjko27%2BMfZ3cIYDvkxA%2BY3v66%2FJcb4Drmh%2B%2BxtrCsefdozi3TFfJNjIFYepYdJ4I8dTpkGJi%2BYcSJQukGP2L%2BlMeGEhiLkkXJOg1LA2CfL9ASnkfB6PPCFYYjD7CovyE%2FkVaY%2BEWvA0i%2BG43VpQfKeLjENMGcbEeKVYLclxqtii4B0yUksS9qSh5YNJUkkQZa7mQsMxYGE8RRIwTGYiokEhYUxWXmE40WEnPTMSqjoLZxoGCc%2BR0y4f2BtCrTxzEl8Ggt7RuJI7MPW94JJ3AjMQR1Mw6qiCUdVNEFut4%2BmlU2M3ZpO6%2FDShDn4bbaXt0FMu5AmZdyjSxoif154J4wmoYvTJerCKmJuaMro7Rb9xpxv5KMLJZxWN1Cskm3u5fit8ZAan2Fuztblk7NNbq0Jvy8ihfVQsYphqVEedYsZEehjJn3ysYnYEvMjiFvi2n6yMOwjTl6q%2B7Fv5%2BXQW0rEThXkAYoUoUKebB%2FlqPITTZnItmBlIqgrms5uuTbRloi7%2B3kHN%2B2z52ZrHGvK8jo3vzwwfjlxLl7%2FPJnT1bN1fW0ucnT6pqZtNaSm%2BoAcDvqlpnlUEuonsY%2FdgIQk5kzUP6yj9G7sslbn%2Bd20u83vl1jM65Btfr9glKOukvhoWIUMWl1BBqzOIdvCdZeqP61%2BJoAR2hduA6OF4ufQU68r2O4w8snrFrlbtESBuEhnoKkPxO5A67j8%2Fs5JDto3hkJRb7OGTUsD1KBaKrWGGuwWtSlyUZoB9jQt%2FYi0lQ5lv0j7U6lEsTORDhS67bJs%2B6CZ2kfp3E%2Fp3FdXB5UCTBXc0V3dsNrVDdQavL3SeT81wQc1%2B%2BrqumnrxoyhTSkgSqkSH6Cu%2BkJiBA8yVI03bagQMVvB%2FtGWIhSgNxQKVIRSKw66FsqgRaHkDevZK8V4r1IONp3%2FWSmGqZ8mldoAONS147ViWMorPrvpu8Liw0w%2Bk1rbdKyW%2FDPQh1paVcuhZubsxWKZpyQWA8CqWCy7sVjUvlN9NdS1WIzzF0tDivf%2B2Sd%2FOXf2ahlYJ6nFVOow2FwtcP9CelNLm99IP1LLObQs71fLaU2LYY7e%2BNZ6vFrUbgu0pRZhFn%2BnycKLPyWB%2BV8%3D%3C%2Fdiagram%3E%3Cdiagram%20id%3D%22sh2_GRfaWBjEPQY1IS1r%22%20name%3D%22P%C3%A1gina-2%22%3EndLPD4IgFAfwv4a7guvHNbO6dPLQmclL2dDnkKb11ycJGevgamNj%2B%2BzL4z0GYWk9HDVvqzMKUIRGYiBsTyiNkzgZNyv3STZ0O0GppZgomiGXD3Anvd6kgM7ZRAZRGdmGWGDTQGEC41pjH8auqEQALS8haMNCXnAFX7GLFKbyU6xnP4EsK39zvHLz1dyHXeGu4gL7D2IZoStC2cAJ2xFr4WKpRjSLMR%2BuhxSUffzwXQ%2F%2FF3jPrqExv9Vk6ZhaaP%2BVCT4Oy54%3D%3C%2Fdiagram%3E%3Cdiagram%20id%3D%22z7aBts8lLuXbh063i8zu%22%20name%3D%22P%C3%A1gina-3%22%3EndLPD4IgFAfwv4a7guvHNbO6dPLQmclL2dDnkKb11ycJGevgamNj%2B%2BzL4z0GYWk9HDVvqzMKUIRGYiBsTyiNkzgZNyv3STZ0O0GppZgomiGXD3Anvd6kgM7ZRAZRGdmGWGDTQGEC41pjH8auqEQALS8haMNCXnAFX7GLFKbyU6xnP4EsK39zvHLz1dyHXeGu4gL7D2IZoStC2cAJ2xFr4WKpRjSLMR%2BuhxSUffzwXQ%2F%2FF3jPrqExv9Vk6ZhaaP%2BVCT4Oy54%3D%3C%2Fdiagram%3E%3C%2Fmxfile%3E)
 
 **Imagem do Diagrama de Casos de Uso:**
 
-<img width="1019" height="688" alt="Diagrama_CasoUso-Proj2-Page-1 drawio" src="https://github.com/user-attachments/assets/a1cb7297-e0a6-4750-9dbf-f1d107ff7e61" />
+<img width="960" height="767" alt="aaaaaaa1-Page-1" src="https://github.com/user-attachments/assets/2ebfdf5a-f542-4d99-a1a6-6a0fba35c2e0" />
 
 ## Descrição dos Casos de Uso
 
+**👥 Atores**
+
+- Cliente;
+
+- Administrador.
+
 **📌 UC_01 – Realizar Cadastro**
 
-- **Atores:** Usuário, Administrador
+- **Atores:** Cliente, Administrador
 
-- **Descrição:** Permitir que usuários e administradores realizem cadastro no sistema.
+- **Descrição:** Permitir que clientes e administradores realizem cadastro no sistema.
 
 **Fluxo Principal**
 
-      1 - O ator acessa a tela de cadastro;
+      1 - O usuário acessa a tela de cadastro;
 
       2 - O sistema solicita os dados necessários para cadastro;
 
-      3 - O ator informa os dados;
+      3 - O usuário informa os dados;
 
       4 - O sistema valida as informações;
 
@@ -30,21 +36,29 @@
 
 **Fluxo Secundário**
 
+- <ins>FS1 - Cadastro Cliente</ins>
+
+      4.1 - O cliente informa o pacote desejado;
+
+- <ins>FS1 - Cadastro Administrador</ins>
+
+      3.1 - O administrador informa o CRM da empresa;
+
 - <ins>FS1 - Dados Inválidos ou Incompletos</ins>
 
       4.1 - O sistema informa o erro;
 
-      4.2 - O ator corrige os dados.
+      4.2 - O usuário corrige os dados.
 
 **📌 UC_02 – Consultar Veículos Disponíveis**
 
-- **Atores:** Usuário
+- **Atores:** Cliente
 
-- **Descrição:** Permitir que o usuário visualize veículos disponíveis próximos à sua localização.
+- **Descrição:** Permitir que o cliente visualize veículos disponíveis próximos à sua localização.
 
 **Fluxo Principal**
 
-      1 - O usuário acessa o mapa;
+      1 - O cliente acessa o mapa;
 
       2 - O sistema exibe os veículos disponíveis.
 
@@ -52,15 +66,15 @@
 
 **Fluxo Secundário**
 
-- <ins>FS1 - Não há Veículos Disponíveis</ins>
+- <ins>FS1 - Veículos Disponíveis</ins>
 
        2.1 - O sistema informa indisponibilidade.
 
 **📌 UC_03 - Utilizar Transporte**
 
-- **Atores:** Usuário
+- **Atores:** Cliente
 
-- **Descrição:** Permitir que o usuário utilize bicicleta ou patinete.
+- **Descrição:** Permitir que o cliente utilize bicicleta ou patinete.
 
 **Fluxo Principal**
 
@@ -80,37 +94,57 @@
 
 **Fluxo Secundário**
 
-- <ins>Área Inválida de Estacionamento</ins>
+- <ins>FS1 - Reserva antecipada</ins>
 
-      6.1 - O sistema impede o encerramento da viagem.
+      1.1 - O cliente comprova a reserva antecipada.
 
-**📌 UC_04 - Realizar Paagmento**
+- <ins>FS2 - Bateria crítica</ins>
 
-- **Atores:** Usuário
+      1.2 - O sistema impede o início da viagem e informa a bateria crítica.
 
-- **Descrição:** Permitir que o usuário realize o pagamento após a utilização do veículo.
+- <ins>FS3 - Área Inadequada de Estacionamento</ins>
+
+      6.1 - O sistema impede a finalização da utilização do veículo.
+
+- <ins>FS4 - Área de estação de alta demanda</ins>
+
+      6.2 - O usuário devolve veículo na estação de alta demanda.
+
+      6.3 - O sistema fornece crédito para próxima viagem.
+
+**📌 UC_04 - Realizar Pagamento**
+
+- **Atores:** Cliente
+
+- **Descrição:** Permitir que o cliente realize o pagamento após a utilização do veículo.
 
 **Fluxo Principal**
 
-      1 - O sistema calcula o valor da corrida;
+      1 - O sistema valida pacote assinado;
 
-      2 - O sistema aplica descontos e créditos;
+      2 - O sistema valida tipo do veículo;
 
-      3 - O sistema apresenta o valor final ao usuário;
+      3 - O sistema calcula o valor da corrida;  
 
-      4 - O usuário seleciona a forma de pagamento;
+      4 - O sistema apresenta o valor final ao cliente;
 
-      5 - O sistema processa o pagamento;
+      5 - O cliente seleciona a forma de pagamento;
 
-      6 - O sistema confirma a transação.
+      6 - O cliente realiza o pagamento;
+
+      7 - O sistema processa o pagamento;
+
+      8 - O sistema confirma a transação.
 
 **Fluxo Secundário**
 
-- <ins>Pagamento não Autorizado</ins>
+- <ins>FS1 - Desconto Estudante/Professor</ins>
 
-      5.1 - O sistema informa falha no pagamento;
+      3.1 - O sistema aplica desconto de 20% no valor;
 
-      5.2 - O usuário realiza o pagamento novamente.
+- <ins>FS1 - Pagamento não Autorizado</ins>
+
+      6.1 - O sistema informa falha no pagamento;
 
 **📌 UC_05 - Cadastrar Veículos**
 
@@ -120,7 +154,7 @@
 
 **Fluxo Principal**
 
-      1 - O administrador acessa o módulo de veículos;
+      1 - O administrador acessa a aba de cadastro de veículos;
 
       2 - O administrador informa os dados do veículo;
 
@@ -130,7 +164,7 @@
 
 **Fluxo Secundário**
 
-- <ins>Dados Inválidos do Veículo</ins>
+- <ins>FS1 - Dados Inválidos do Veículo</ins>
 
       3.1 - O sistema solicita correção.
 
@@ -142,4 +176,46 @@
 
 ** Fluxo Principal**
 
-       1 - O administrador acessa a 
+       1 - O administrador acessa a aba de gerenciamento de frota;
+
+       2 - O administrador monitora a frota;
+
+       3 - O administrador verifica estado do veículo;
+
+       4 - O administrador consulta o histórico de viagens;
+
+       5 - O administrador finaliza gerenciamento de frota;
+
+- <ins>FS1 - Veículo com bateria crítica</ins>
+
+      3.1 - O admistrador solicita recolhimento do veículo para carregamento.
+
+- <ins>FS1 - Manutenção do veículo</ins>
+
+      3.2 - O admistrador solicita recolhimento do veículo para manutenção.
+
+**📌 UC_07 - Gerar Relatório**
+
+- **Atores:** Administrador
+
+- **Descrição:** Permitir a geração e envio de relatórios, feitas pelo adminitrador.
+
+**Fluxo Principal**
+
+      1 - O administrador consolida informações:
+       
+          1.1 - Utilização de veículos por região;
+
+          1.2 - Faturamento diário;
+    
+          1.3 - Alertas de veículos parados há mais de 24 horas.
+
+      2 - O sistema armazena o relatório.
+
+**Fluxo Secundário**
+
+- <ins>Falha no armazenamento</ins>
+
+      2.1 - Relatório sofre erro no armazenamento;
+
+      2.2 - Sistema informa a falha;
