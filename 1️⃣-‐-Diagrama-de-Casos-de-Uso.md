@@ -78,15 +78,15 @@
 
 **Fluxo Principal**
 
-      1 - O usuário seleciona um veículo;
+      1 - O cliente seleciona um veículo;
 
       2 - O sistema realiza o desbloqueio;
 
-      3 - O usuário inicia a viagem;
+      3 - O cliente inicia a viagem;
 
       4 - O sistema monitora o trajeto;
 
-      5 - O usuário encerra a viagem;
+      5 - O cliente encerra a viagem;
 
       6 - O sistema valida a área de estacionamento;
 
@@ -110,7 +110,7 @@
 
 - <ins>FS4 - Área de estação de alta demanda</ins>
 
-      6.3 - O usuário devolve veículo na estação de alta demanda;
+      6.3 - O cliente devolve veículo na estação de alta demanda;
 
       6.4 - O sistema fornece crédito para próxima viagem.
 
