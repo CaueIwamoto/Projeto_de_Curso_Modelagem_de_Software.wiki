@@ -84,7 +84,7 @@
 
       3.5 - Sistema permite a redefinição de senha.
 
-**📌 UC_02 – Consultar Veículos Disponíveis**
+**📌 UC_03 – Consultar Veículos Disponíveis**
 
 - **Atores:** Cliente
 
@@ -104,7 +104,7 @@
 
        2.1 - O sistema informa indisponibilidade.
 
-**📌 UC_03 - Utilizar Transporte**
+**📌 UC_04 - Utilizar Transporte**
 
 - **Atores:** Cliente
 
@@ -154,7 +154,7 @@
 
       6.4 - O sistema fornece crédito para próxima viagem.
 
-**📌 UC_04 - Realizar Pagamento**
+**📌 UC_05 - Realizar Pagamento**
 
 - **Atores:** Cliente
 
@@ -186,7 +186,7 @@
 
       6.1 - O sistema informa falha no pagamento;
 
-**📌 UC_05 - Cadastrar Veículos**
+**📌 UC_06 - Cadastrar Veículos**
 
 - **Atores:** Administrador
 
@@ -208,7 +208,7 @@
 
       3.1 - O sistema solicita correção.
 
-**📌 UC_06 - Gerenciar Frota**
+**📌 UC_07 - Gerenciar Frota**
 
 - **Atores:** Administrador
 
@@ -234,7 +234,7 @@
 
       3.2 - O admistrador solicita ordem de serviço para recolhimento do veículo para manutenção.
 
-**📌 UC_07 - Gerar Relatório**
+**📌 UC_08 - Gerar Relatório**
 
 - **Atores:** Administrador
 
