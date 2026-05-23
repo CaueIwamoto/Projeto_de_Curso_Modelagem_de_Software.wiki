@@ -222,11 +222,11 @@
 
 - <ins>FS1 - Veículo com bateria crítica</ins>
 
-      3.1 - O admistrador solicita recolhimento do veículo para carregamento.
+      3.1 - O admistrador solicita ordem de serviço para recolhimento do veículo para carregamento.
 
 - <ins>FS1 - Manutenção do veículo</ins>
 
-      3.2 - O admistrador solicita recolhimento do veículo para manutenção.
+      3.2 - O admistrador solicita ordem de serviço para recolhimento do veículo para manutenção.
 
 **📌 UC_07 - Gerar Relatório**
 
