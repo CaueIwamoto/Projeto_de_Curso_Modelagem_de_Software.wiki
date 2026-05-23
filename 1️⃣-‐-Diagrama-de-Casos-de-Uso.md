@@ -104,13 +104,15 @@
 
 - <ins>FS3 - Área Inadequada de Estacionamento</ins>
 
-      6.1 - O sistema impede a finalização da utilização do veículo.
+      6.1 - O sistema informa que a área para estacionar é inadequada;
+
+      6.2 - O sistema impede a finalização da utilização do veículo.
 
 - <ins>FS4 - Área de estação de alta demanda</ins>
 
-      6.2 - O usuário devolve veículo na estação de alta demanda;
+      6.3 - O usuário devolve veículo na estação de alta demanda;
 
-      6.3 - O sistema fornece crédito para próxima viagem.
+      6.4 - O sistema fornece crédito para próxima viagem.
 
 **📌 UC_04 - Realizar Pagamento**
 
