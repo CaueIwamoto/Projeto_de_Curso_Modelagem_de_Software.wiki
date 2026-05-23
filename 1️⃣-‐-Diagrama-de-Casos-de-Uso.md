@@ -1,10 +1,10 @@
 # Diagrama de Casos de Uso
 
-[Link para acessar o Diagrama de Casos de Uso pelo draw.io](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=aaaaaaa1.drawio&dark=auto#R%3Cmxfile%20pages%3D%223%22%3E%3Cdiagram%20name%3D%22Page-1%22%20id%3D%22RTwpeuBTbLOvII1Ba7TI%22%3E7Vpdb5swFP01PG4CjEnymK%2B2UzupavbRPk0uuMErYGZMk%2FTXzwQTwGRpQoEpUqU8cC%2FXxhyfw70XooFpsL5kKPK%2BUhf7mqm7aw3MNNM0oGlq6U93N5lnBIaZY8mIK4MKx4K8YunUpTchLo4rgZxSn5Oo6nRoGGKHV3yIMbqqhj1Rv3rVCC1xzbFwkF%2F3%2FiQu9zLvEOqF%2FwqTpZdf2dDlmQDlwdIRe8ilq5ILzDUwZZTy7ChYT7Gfgpfjko27%2BMfZ3cIYDvkxA%2BY3v66%2FJcb4Drmh%2B%2BxtrCsefdozi3TFfJNjIFYepYdJ4I8dTpkGJi%2BYcSJQukGP2L%2BlMeGEhiLkkXJOg1LA2CfL9ASnkfB6PPCFYYjD7CovyE%2FkVaY%2BEWvA0i%2BG43VpQfKeLjENMGcbEeKVYLclxqtii4B0yUksS9qSh5YNJUkkQZa7mQsMxYGE8RRIwTGYiokEhYUxWXmE40WEnPTMSqjoLZxoGCc%2BR0y4f2BtCrTxzEl8Ggt7RuJI7MPW94JJ3AjMQR1Mw6qiCUdVNEFut4%2BmlU2M3ZpO6%2FDShDn4bbaXt0FMu5AmZdyjSxoif154J4wmoYvTJerCKmJuaMro7Rb9xpxv5KMLJZxWN1Cskm3u5fit8ZAan2Fuztblk7NNbq0Jvy8ihfVQsYphqVEedYsZEehjJn3ysYnYEvMjiFvi2n6yMOwjTl6q%2B7Fv5%2BXQW0rEThXkAYoUoUKebB%2FlqPITTZnItmBlIqgrms5uuTbRloi7%2B3kHN%2B2z52ZrHGvK8jo3vzwwfjlxLl7%2FPJnT1bN1fW0ucnT6pqZtNaSm%2BoAcDvqlpnlUEuonsY%2FdgIQk5kzUP6yj9G7sslbn%2Bd20u83vl1jM65Btfr9glKOukvhoWIUMWl1BBqzOIdvCdZeqP61%2BJoAR2hduA6OF4ufQU68r2O4w8snrFrlbtESBuEhnoKkPxO5A67j8%2Fs5JDto3hkJRb7OGTUsD1KBaKrWGGuwWtSlyUZoB9jQt%2FYi0lQ5lv0j7U6lEsTORDhS67bJs%2B6CZ2kfp3E%2Fp3FdXB5UCTBXc0V3dsNrVDdQavL3SeT81wQc1%2B%2BrqumnrxoyhTSkgSqkSH6Cu%2BkJiBA8yVI03bagQMVvB%2FtGWIhSgNxQKVIRSKw66FsqgRaHkDevZK8V4r1IONp3%2FWSmGqZ8mldoAONS147ViWMorPrvpu8Liw0w%2Bk1rbdKyW%2FDPQh1paVcuhZubsxWKZpyQWA8CqWCy7sVjUvlN9NdS1WIzzF0tDivf%2B2Sd%2FOXf2ahlYJ6nFVOow2FwtcP9CelNLm99IP1LLObQs71fLaU2LYY7e%2BNZ6vFrUbgu0pRZhFn%2BnycKLPyWB%2BV8%3D%3C%2Fdiagram%3E%3Cdiagram%20id%3D%22sh2_GRfaWBjEPQY1IS1r%22%20name%3D%22P%C3%A1gina-2%22%3EndLPD4IgFAfwv4a7guvHNbO6dPLQmclL2dDnkKb11ycJGevgamNj%2B%2BzL4z0GYWk9HDVvqzMKUIRGYiBsTyiNkzgZNyv3STZ0O0GppZgomiGXD3Anvd6kgM7ZRAZRGdmGWGDTQGEC41pjH8auqEQALS8haMNCXnAFX7GLFKbyU6xnP4EsK39zvHLz1dyHXeGu4gL7D2IZoStC2cAJ2xFr4WKpRjSLMR%2BuhxSUffzwXQ%2F%2FF3jPrqExv9Vk6ZhaaP%2BVCT4Oy54%3D%3C%2Fdiagram%3E%3Cdiagram%20id%3D%22z7aBts8lLuXbh063i8zu%22%20name%3D%22P%C3%A1gina-3%22%3EndLPD4IgFAfwv4a7guvHNbO6dPLQmclL2dDnkKb11ycJGevgamNj%2B%2BzL4z0GYWk9HDVvqzMKUIRGYiBsTyiNkzgZNyv3STZ0O0GppZgomiGXD3Anvd6kgM7ZRAZRGdmGWGDTQGEC41pjH8auqEQALS8haMNCXnAFX7GLFKbyU6xnP4EsK39zvHLz1dyHXeGu4gL7D2IZoStC2cAJ2xFr4WKpRjSLMR%2BuhxSUffzwXQ%2F%2FF3jPrqExv9Vk6ZhaaP%2BVCT4Oy54%3D%3C%2Fdiagram%3E%3C%2Fmxfile%3E)
+[Link para acessar o Diagrama de Casos de Uso pelo draw.io](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Diagrama%20sem%20nome.drawio&dark=auto#R%3Cmxfile%20pages%3D%223%22%3E%3Cdiagram%20name%3D%22Page-1%22%20id%3D%22RTwpeuBTbLOvII1Ba7TI%22%3E7Vpdk5o8GP01XLZDCKBe%2BrntrJ3ZWfu23atOFlJNi4Q3xFX31zdIEAjUKkvoOOOV5CEJ4eScPB9owPF6d8dQtPpEfRwYlunvDDgxLMuCPVv8JJZ9agHAMlPLkhFf2nLDgrxiacy6bYiP41JHTmnASVQ2ejQMscdLNsQY3Za7%2FaBB%2BakRWuKKYeGhoGr9Sny%2BSq19x8ztHzBZrrInA1PeWaOsszTEK%2BTTbcEEpwYcM0p5erXejXGQoJfhko6b%2FeHucWEMh%2FycAdP59%2FvPGzB8RH7o%2F1rt7Q88elczizTFfJ9hIFYeJZebdTD0OGUGHL1gxolAaY6ecfBAY8IJDUWXZ8o5XRc6DAOyTG5wGgnriq8D0QDiMn3KCwo28injgIg1YGkXw%2FGusCD5TneYrjFne9FlVYDdlRhv8y2C0iQnsW3ZlkR0LEeSRBJkeZw5x1BcSBgvgRSeg6mYSFBYNEbbFeF4ESEvubMVMvobTjSMNwFHTJi%2FYGMMjeHE2wQ0Fu0JiSOxDwfbCyZxIzB7VTCBXUbTGZTRtDM9tI%2BmPECwX9FpFV66YR7%2BO9uL2yCmXcgmZXxFlzREwTS3jhjdhD5OlmiKVt5nThNGH7boJ%2BZ8L48utOG0vIFilWz%2FTY4%2FNJ6Sxnsna052xZuTfdbaEf4t7ylaT6VWPixpFEc9YEYE%2BphJmzw2EVtifgZxC1yrJwvDAeLkpbwfdTsvhz5QInYqJw9UpAgU8qT7KEcVTzRlItd2yhO5iqbTV65MdCDi8X3ewE336rnZGseasrzKzY9PjN%2BNvNnr%2Fz%2Bs8faXfX9vLTJ0uqZmz2xITfWAHMBuqWmd5YS6cexDf01CEnMm4h%2Bmyb2Do9fS7t8tV69%2Fv8NiXo8c%2FPuMUY50OfFBvwyZa%2BqCDNraITvA9ZioP4l%2BRpAR2hVuvV4Lwc%2BpU08XbI8YBeT1gNwDWqK1eIg20NQDUR9omsPv%2FzjJQPvMUCjibdYwaWmAmquGSq2h5uhFbYx8lHiAmqSlG5G2kqHUi7Q7lUoUtYm0p9ANDLSBZhm30Lmb0LmrrM5RAjBVcGdndf1yVtdXY%2FD2Qud6asIbNbvK6vSkdUPG0L7QIUqoEp%2BgrlqQcJyTDFX7W5ajEDFdQf1oWxHKMbu5OMdUhFKpo%2BgWSq9FoWQJ69UrBbxVKSeTzn%2BsFGCZl0mlMsC1TeN8rQBbKfH1mtYK8w8z2ULU2EazWrLPQDe1tKqWU8nM1YvF7l%2FiWAB0FIdgNRaLmneqpSHdYgHXL5aGFO%2F8s09WnLt6tfTNi9RiKXGY21wtTv1COlNLm99Ib67lGlKWt6vlsqQFWIOyb7HVb63nq0XJnuBAm1pm0fw1os%2FcBO67aPd1RqZfvndYVJ%2FTJQllB%2B21OghbqNXVAnYr1Wmoh5yi5pWXQ6B7yclS%2BeTeNMPru%2BUTCva1JXi1m9dm2fDmhK9AJ2%2F3wZcpBdhAye%2BaltiB6arBQFtaEc38L61p9%2FyfwXD6Gw%3D%3D%3C%2Fdiagram%3E%3Cdiagram%20id%3D%22sh2_GRfaWBjEPQY1IS1r%22%20name%3D%22P%C3%A1gina-2%22%3EndLPD4IgFAfwv4a7guvHNbO6dPLQmclL2dDnkKb11ycJGevgamNj%2B%2BzL4z0GYWk9HDVvqzMKUIRGYiBsTyiNkzgZNyv3STZ0O0GppZgomiGXD3Anvd6kgM7ZRAZRGdmGWGDTQGEC41pjH8auqEQALS8haMNCXnAFX7GLFKbyU6xnP4EsK39zvHLz1dyHXeGu4gL7D2IZoStC2cAJ2xFr4WKpRjSLMR%2BuhxSUffzwXQ%2F%2FF3jPrqExv9Vk6ZhaaP%2BVCT4Oy54%3D%3C%2Fdiagram%3E%3Cdiagram%20id%3D%22z7aBts8lLuXbh063i8zu%22%20name%3D%22P%C3%A1gina-3%22%3EndLPD4IgFAfwv4a7guvHNbO6dPLQmclL2dDnkKb11ycJGevgamNj%2B%2BzL4z0GYWk9HDVvqzMKUIRGYiBsTyiNkzgZNyv3STZ0O0GppZgomiGXD3Anvd6kgM7ZRAZRGdmGWGDTQGEC41pjH8auqEQALS8haMNCXnAFX7GLFKbyU6xnP4EsK39zvHLz1dyHXeGu4gL7D2IZoStC2cAJ2xFr4WKpRjSLMR%2BuhxSUffzwXQ%2F%2FF3jPrqExv9Vk6ZhaaP%2BVCT4Oy54%3D%3C%2Fdiagram%3E%3C%2Fmxfile%3E)
 
 **Imagem do Diagrama de Casos de Uso:**
 
-<img width="960" height="767" alt="aaaaaaa1-Page-1" src="https://github.com/user-attachments/assets/2ebfdf5a-f542-4d99-a1a6-6a0fba35c2e0" />
+<img width="944" height="698" alt="Diagrama sem nome-Page-1" src="https://github.com/user-attachments/assets/064cf4bb-046e-4cd3-a2f3-f8e8a078dde8" />
 
 ## Descrição dos Casos de Uso
 
@@ -49,6 +49,40 @@
       4.1 - O sistema informa o erro;
 
       4.2 - O usuário corrige os dados.
+
+**📌 UC_02 – Realizar Login**
+
+- **Atores:** Cliente, Administrador.
+
+- **Descrição:** Permitir que o cliente/administrador acesse a sua conta no sistema.
+
+**Fluxo Principal**
+
+      1 - O usuário acessa a tela de Login;
+
+      2 - O sistema solicita os dados necessários para Login;
+
+      3 - Usuário informa os dados;
+
+      4 - O sistema valida as informações;
+
+      5 - O sistema confirma o Login realizado.
+
+**Fluxo Secundário**
+
+- <ins>FS1 - Dados inválidas</ins>
+
+      3.1 - Sistema informa o erro de autenticação;
+
+- <ins>FS2 - Redefinir Senha</ins>
+
+      3.2 - Usuário seleciona a opção “Esqueci minha senha”;
+
+      3.3 - Sistema envia um código para o e-mail cadastrado;
+  
+      3.4 - Cliente informa o código;
+
+      3.5 - Sistema permite a redefinição de senha.
 
 **📌 UC_02 – Consultar Veículos Disponíveis**
 
