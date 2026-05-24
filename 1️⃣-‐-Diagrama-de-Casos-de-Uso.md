@@ -138,17 +138,13 @@
 
       1.2 - O sistema cancela reserva antecipada.
 
-- <ins>FS3 - Bateria crítica</ins>
-
-      1.2 - O sistema impede o início da viagem e informa a bateria crítica.
-
-- <ins>FS4 - Área Inadequada de Estacionamento</ins>
+- <ins>FS3 - Área Inadequada de Estacionamento</ins>
 
       6.1 - O sistema informa que a área para estacionar é inadequada;
 
       6.2 - O sistema impede a finalização da utilização do veículo.
 
-- <ins>FS5 - Área de estação de alta demanda</ins>
+- <ins>FS4 - Área de estação de alta demanda</ins>
 
       6.3 - O cliente devolve veículo na estação de alta demanda;
 
